@@ -6749,8 +6749,8 @@
       "platform": "macOS / Masaüstü"
     }
   ],
-  "updatedAt": "2027-01-02T08:25:32Z",
-  "stateRevision": 348,
+  "updatedAt": "2027-01-02T10:19:59Z",
+  "stateRevision": 349,
   "cities": [
     "Adana",
     "Adıyaman",
@@ -6915,8 +6915,8 @@
   },
   "customRoutePersonnelPool": [],
   "logoMetadata": {
-    "queryTimestamp": "2027-01-02T11:25:31+03:00",
-    "queryDateFormatted": "02.01.2027 11:25",
+    "queryTimestamp": "2027-01-02T13:19:59+03:00",
+    "queryDateFormatted": "02.01.2027 13:19",
     "latestInvoiceDate": "31.12.2026",
     "latestInvoiceMoment": "31.12.2026 23:59:59",
     "totalCariRecords": 28932,
